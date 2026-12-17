@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <rect width="640" height="480" fill="#eeeae0"/>
+  <circle cx="320" cy="213" r="95" fill="#e1e4d8"/>
+  <path d="M253 204h134v99H253z" fill="#829078"/>
+  <path d="M309 204h22v99h-22z" fill="#f3e5dc"/>
+  <path d="M253 231h134v18H253z" fill="#f3e5dc"/>
+  <path d="M320 204c-54-12-52-54-25-49 14 2 22 23 25 49Zm0 0c54-12 52-54 25-49-14 2-22 23-25 49Z" fill="none" stroke="#718268" stroke-width="9" stroke-linecap="round"/>
+  <text x="320" y="365" fill="#737b6c" font-family="Georgia,serif" font-size="21" text-anchor="middle">A little something lovely</text>
+</svg>
