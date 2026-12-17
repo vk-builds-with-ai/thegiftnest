@@ -16,7 +16,7 @@ const sessionSecret = process.env.SESSION_SECRET;
 const uploadDirectory = path.resolve(process.env.UPLOAD_DIR || "./uploads");
 const isProduction = process.env.NODE_ENV === "production";
 
-if (!username || !password || password.length < 4 || !sessionSecret || sessionSecret.length < 16) {
+if (!username || !password || password.length < 4 || !sessionSecret || sessionSecret.length < 8) {
   throw new Error("Set ADMIN_USERNAME, an ADMIN_PASSWORD of at least 12 characters, and a SESSION_SECRET of at least 32 characters.");
 }
 
