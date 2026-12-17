@@ -97,9 +97,9 @@ function App() {
   return (
     <div className="app-shell">
       <header className="site-header">
-        <button className="brand" onClick={() => { setPage("home"); setActiveCategoryId(null); }} aria-label="The Gift Nest home">
+        <button className="brand" onClick={() => { setPage("home"); setActiveCategoryId(null); }} aria-label="𝒯𝒽𝑒 𝒢𝒾𝒻𝓉 𝒩𝑒𝓼𝓉 home">
           <span className="brand-mark"><Gift size={20} strokeWidth={1.8} /></span>
-          <span className="brand-name">the gift nest<span>.</span></span>
+          <span className="brand-name">𝒯𝒽𝑒 𝒢𝒾𝒻𝓉 𝒩𝑒𝓼𝓽<span>✦</span></span>
         </button>
         <nav className="header-nav" aria-label="Main navigation">
           <button className="nav-link" onClick={() => { setPage("home"); setActiveCategoryId(null); }}>Our collections</button>
@@ -339,7 +339,7 @@ function ReviewPage({ category, items, onUpdate, onBrowse, onBack, onToast }) {
 }
 
 function Footer() {
-  return <footer className="site-footer"><button className="brand footer-brand" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}><span className="brand-mark"><Gift size={17} /></span><span className="brand-name">the gift nest<span>.</span></span></button><span>Thoughtful gifts for life’s lovely moments.</span><span>Made with a little extra love <Heart size={13} fill="currentColor" /></span></footer>;
+  return <footer className="site-footer"><button className="brand footer-brand" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}><span className="brand-mark"><Gift size={17} /></span><span className="brand-name">𝒯𝒽𝑒 𝒢𝒾𝒻𝓉 𝒩𝑒𝓼𝓉<span>✦</span></span></button><span>Thoughtful gifts for life’s lovely moments.</span><span>Made with a little extra love <Heart size={13} fill="currentColor" /></span></footer>;
 }
 
 function AdminModal({ categories, onClose, onSaved }) {
@@ -474,7 +474,7 @@ function AdminDashboard({ categories, onLogout, onSaved, error, setError, busy, 
   }
 
   return <div className="admin-dashboard">
-    <div className="admin-topline"><span className="admin-brand"><span className="brand-mark"><Gift size={16} /></span> The Gift Nest <span className="admin-badge">ADMIN</span></span><button className="admin-logout" onClick={onLogout}>Sign out</button></div>
+    <div className="admin-topline"><span className="admin-brand"><span className="brand-mark"><Gift size={16} /></span> 𝒯𝒽𝑒 𝒢𝒾𝒻𝓉 𝒩𝑒𝓼𝓉 <span className="admin-badge">ADMIN</span></span><button className="admin-logout" onClick={onLogout}>Sign out</button></div>
     <div className="admin-heading"><div><p className="eyebrow">A little backstage</p><h2 id="admin-title">Tend your <em>collections.</em></h2></div><button className="button button-outline button-small" onClick={() => { setEditingCategory(null); setCategoryForm(true); setError(""); }}><Plus size={15} /> New category</button></div>
     {(error || notice) && <div className={error ? "admin-alert form-error" : "admin-alert success-alert"} role={error ? "alert" : "status"}>{error || notice}<button onClick={() => { setError(""); setNotice(""); }} aria-label="Dismiss message"><X size={14} /></button></div>}
     <div className="admin-body"><aside className="admin-categories"><span className="admin-label">CATEGORIES · {categories.length}</span>{categories.map((item) => <button key={item.id} className={item.id === activeId ? "admin-category active" : "admin-category"} onClick={() => { setActiveId(item.id); setEditingGift(null); }}><span>{item.name}</span><span>{item.gifts.length}</span></button>)}</aside>

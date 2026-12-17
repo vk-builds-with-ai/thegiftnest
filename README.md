@@ -53,3 +53,23 @@ Uploaded images must be JPG, PNG, WEBP, or GIF and no larger than 5 MB. Admin gi
 ## WhatsApp and PDF notes
 
 The Web Share API is available only in supported browsers/secure contexts and may depend on the device’s installed share targets. If sharing is unavailable, the PDF downloads and WhatsApp opens with a prefilled message; the user must attach the downloaded PDF and complete sending themselves. On desktop, local development uses HTTP on `localhost`, which browsers treat as a secure context for sharing where supported.
+
+
+Public endpoints
+
+GET /api/health — Server health check
+GET /api/categories — Retrieve catalog categories and gifts
+GET /api/admin/session — Check whether an admin is logged in
+POST /api/admin/login — Authenticate admin
+POST /api/admin/logout — End admin session
+GET /uploads/:filename — Retrieve uploaded images
+Admin endpoints
+
+Require an authenticated admin session:
+
+POST /api/categories — Create category
+PUT /api/categories/:id — Update category
+DELETE /api/categories/:id — Delete category
+POST /api/categories/:id/gifts — Add gift
+PUT /api/gifts/:id — Update gift
+DELETE /api/gifts/:id — Delete gift
